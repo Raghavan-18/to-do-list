@@ -1,0 +1,109 @@
+/* ---------- GLOBAL ---------- */
+body {
+    margin: 0;
+    background-image: url("background.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+/* ---------- HEADER ---------- */
+.greeting {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(50, 181, 210);
+    margin-bottom: 10px;
+}
+.welcome {
+    color: white;
+    margin: 0;
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    height: 65px;
+}
+/* ---------- INPUT AREA ---------- */
+.do-header {
+    display: grid;
+    grid-template-columns: 200px 150px 70px;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.add-input,
+.add-date {
+    height: 30px;
+}
+.add-button {
+    height: 32px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 6px 12px;
+}
+/* ---------- MAIN LAYOUT ---------- */
+.do-body {
+    display: grid;
+    grid-template-columns: 700px 300px 300px;
+    gap: 20px;
+    
+    margin: 20px;
+    align-items: start;
+}
+/* ---------- COLUMN PANELS ---------- */
+.tasks,
+.date-task,
+.button {
+    display: grid;
+    grid-auto-rows: 56px;   /* SAME height for each row */
+    row-gap: 16px;          /* SPACE between rows */
+    background: rgba(255, 255, 255, 0.95);
+    padding: 16px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+.button {
+    margin-left:150px;
+}
+.date-task {
+    margin-left:100px;
+}
+/* ---------- ROW BASE (IMPORTANT) ---------- */
+.row {
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+/* ---------- COLUMN-SPECIFIC ALIGNMENT ---------- */
+.tasks .row {
+    justify-content: flex-start;
+}
+.date-task .row {
+    justify-content: center;
+    font-size: 14px;
+}
+
+.button .row {
+    justify-content: center;
+}
+/* ---------- DELETE BUTTON ---------- */
+.delete {
+    height: 32px;
+    width: 75px;
+    font-size: 13px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.tasks:empty,
+.date-task:empty,
+.button:empty {
+    display: none;
+}
